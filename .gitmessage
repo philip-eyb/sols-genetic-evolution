@@ -1,0 +1,10 @@
+# Typen: feat | fix | docs | style | refactor | perf | test | chore | dna
+# Beispiel: feat(dna): epigenetischen Schalter "hypothesis_mode" ergänzt
+
+<type>(<scope>): <subject>
+
+<body>
+- Motivation/Details:
+- Breaking Changes?:
+- Referenzen/Issue:
+</body>

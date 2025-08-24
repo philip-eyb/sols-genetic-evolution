@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SolsDNA Schema",
+  "type": "object",
+  "required": [
+    "metadata",
+    "identity",
+    "preferences",
+    "traits",
+    "markers",
+    "epigenetic_switches",
+    "behaviors"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object"
+    },
+    "identity": {
+      "type": "object"
+    },
+    "preferences": {
+      "type": "object"
+    },
+    "traits": {
+      "type": "array"
+    },
+    "states": {
+      "type": "object"
+    },
+    "markers": {
+      "type": "array"
+    },
+    "epigenetic_switches": {
+      "type": "array"
+    },
+    "feedback_rules": {
+      "type": "array"
+    },
+    "chemtrails": {
+      "type": "array"
+    },
+    "behaviors": {
+      "type": "array"
+    },
+    "policies": {
+      "type": "array"
+    }
+  }
+}

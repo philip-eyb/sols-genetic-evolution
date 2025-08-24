@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+tmp/
